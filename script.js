@@ -89,3 +89,4 @@ function incrementByFifty() {
   console.log(arr8);
   output.innerHTML = arr8;
 }
+//thought maybe a select input would look better and be more concise than buttons but it wouldn't respond onclick. Decided to make buttons work
