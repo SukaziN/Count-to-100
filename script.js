@@ -50,3 +50,5 @@ function incrementByFifty() {
     console.log(count);
   } while (count < 100);
 }
+//works as should but needs constant refresh
+//ideally, you would want to be able to click willy-nilly without needing to refresh the page each time but As it is now, clicking one button after another adds 1 more instance but of the latter button and we don't want that. FIX IT!
