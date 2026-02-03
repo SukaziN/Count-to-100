@@ -52,3 +52,4 @@ function incrementByFifty() {
 }
 //works as should but needs constant refresh
 //ideally, you would want to be able to click willy-nilly without needing to refresh the page each time but As it is now, clicking one button after another adds 1 more instance but of the latter button and we don't want that. FIX IT!
+//Try declaring count as a block variable in each function (for the refresh issue) and storing each outcome in an array using the push method before injecting it in HTML (for the innerHTML issue)
