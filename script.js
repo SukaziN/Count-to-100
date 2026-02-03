@@ -1,52 +1,63 @@
-let count = 0;
 let output = document.getElementById("output");
 function incrementByOne() {
+  let count = 0; //declaring this in the scope of each function did fix the constant need to refresh
+  let arr1 = [count];
   do {
     count++;
     console.log(count);
-    //output.innerHTML = `${count}`; curiously, this crashes the program. Try using appendChild instead. It's possible that innerHTML replaces each number as the loop adds them and therefore struggles outputting them all.
+    arr1.push(count);
   } while (count < 100);
+
+  console.log(arr1);
+  output.innerHTML = arr1; //works fine, I just need to modify the format so it's appealing
 }
 
 function incrementByTwo() {
+  let count = 0;
   do {
     count += 2;
     console.log(count);
   } while (count < 100);
 }
 function incrementByFour() {
+  let count = 0;
   do {
     count += 4;
     console.log(count);
   } while (count < 100);
 }
 function incrementByFive() {
+  let count = 0;
   do {
     count += 5;
     console.log(count);
   } while (count < 100);
 }
 function incrementByTen() {
+  let count = 0;
   do {
     count += 10;
     console.log(count);
   } while (count < 100);
 }
 function incrementByTwenty() {
+  let count = 0;
   do {
     count += 20;
     console.log(count);
   } while (count < 100);
 }
 function incrementByTwentyFive() {
+  let count = 0;
   do {
     count += 25;
     console.log(count);
   } while (count < 100);
 }
 function incrementByFifty() {
+  let count = 0;
   do {
-    count += 25;
+    count += 50;
     console.log(count);
   } while (count < 100);
 }
