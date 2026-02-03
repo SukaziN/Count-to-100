@@ -14,53 +14,78 @@ function incrementByOne() {
 
 function incrementByTwo() {
   let count = 0;
+  let arr2 = [count];
   do {
     count += 2;
     console.log(count);
+    arr2.push(count);
   } while (count < 100);
+  console.log(arr2);
+  output.innerHTML = arr2;
 }
 function incrementByFour() {
   let count = 0;
+  let arr3 = [count];
   do {
     count += 4;
     console.log(count);
+    arr3.push(count);
   } while (count < 100);
+  console.log(arr3);
+  output.innerHTML = arr3;
 }
 function incrementByFive() {
   let count = 0;
+  let arr4 = [count];
   do {
     count += 5;
     console.log(count);
+    arr4.push(count);
   } while (count < 100);
+  console.log(arr4);
+  output.innerHTML = arr4;
 }
 function incrementByTen() {
   let count = 0;
+  let arr5 = [count];
   do {
     count += 10;
     console.log(count);
+    arr5.push(count);
   } while (count < 100);
+  console.log(arr5);
+  output.innerHTML = arr5;
 }
 function incrementByTwenty() {
   let count = 0;
+  let arr6 = [count];
   do {
     count += 20;
     console.log(count);
+    arr6.push(count);
   } while (count < 100);
+  console.log(arr6);
+  output.innerHTML = arr6;
 }
 function incrementByTwentyFive() {
   let count = 0;
+  let arr7 = [count];
   do {
     count += 25;
     console.log(count);
+    arr7.push(count);
   } while (count < 100);
+  console.log(arr7);
+  output.innerHTML = arr7;
 }
 function incrementByFifty() {
   let count = 0;
+  let arr8 = [count];
   do {
     count += 50;
     console.log(count);
+    arr8.push(count);
   } while (count < 100);
+  console.log(arr8);
+  output.innerHTML = arr8;
 }
-//works as should but needs constant refresh
-//ideally, you would want to be able to click willy-nilly without needing to refresh the page each time but As it is now, clicking one button after another adds 1 more instance but of the latter button and we don't want that. FIX IT!
-//Try declaring count as a block variable in each function (for the refresh issue) and storing each outcome in an array using the push method before injecting it in HTML (for the innerHTML issue)
