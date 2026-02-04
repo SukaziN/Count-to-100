@@ -7,7 +7,6 @@ function incrementByOne() {
     console.log(count);
     arr1.push(count);
   } while (count < 100);
-
   console.log(arr1);
   output.innerHTML = arr1; //works fine, I just need to modify the format so it's appealing
 }
